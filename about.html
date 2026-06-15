@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Alex Mercer's background, technical skills, and professional timeline in Web Accessibility engineering.">
+    <meta name="keywords" content="Accessibility Consultant, UI Developer, WCAG Audit, Web Standards, Keyboard Accessibility, Alex Mercer Biography">
+    <meta name="author" content="Alex Mercer">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://alexmercer.dev/about.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alexmercer.dev/about.html">
+    <meta property="og:title" content="About Alex Mercer | Accessibility Engineer">
+    <meta property="og:description" content="Discover the professional background, core skills, and career milestones of Alex Mercer. Dedicated to inclusive web engineering.">
+    <meta property="og:image" content="https://alexmercer.dev/images/avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alexmercer.dev/about.html">
+    <meta property="twitter:title" content="About Alex Mercer | Accessibility Engineer">
+    <meta property="twitter:description" content="Discover the professional background, core skills, and career milestones of Alex Mercer. Dedicated to inclusive web engineering.">
+    <meta property="twitter:image" content="https://alexmercer.dev/images/avatar.png">
+
+    <title>About | Alex Mercer - Accessibility Specialist</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Skip link for keyboard navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="Alex Mercer Portfolio Home">
+                Alex<span class="logo-dot">.</span>Mercer
+            </a>
+            
+            <nav class="nav" aria-label="Primary Navigation">
+                <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul id="nav-menu" class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link" aria-current="page">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-pressed="false" aria-label="Switch to light theme">
+                    <svg class="theme-icon-dark" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 2a1 1 0 01.7.3l.7.7a1 1 0 01-1.4 1.4L14 5.7a1 1 0 01-.7-.7.9.9 0 011-1zm-8 .3a1 1 0 010 1.4l-.7.7a1 1 0 01-1.4-1.4l.7-.7a1 1 0 011.4 0zM10 6a4 4 0 100 8 4 4 0 000-8zM3 9a1 1 0 110 2H2a1 1 0 110-2h1zm15 0a1 1 0 110 2h-1a1 1 0 110-2h1zM5 14.3a1 1 0 011.4 0l.7.7a1 1 0 01-1.4 1.4l-.7-.7a1 1 0 010-1.4zm10.7 0a1 1 0 010 1.4l-.7.7a1 1 0 01-1.4-1.4l.7-.7a1 1 0 011.4 0zM10 16a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1z"></path>
+                    </svg>
+                    <svg class="theme-icon-light" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <div class="container section">
+            
+            <!-- Breadcrumbs Navigation for SEO & Accessibility -->
+            <nav aria-label="Breadcrumb" style="margin-bottom: 2rem;">
+                <ol style="display: flex; list-style: none; gap: 0.5rem; font-size: 0.9rem; padding: 0;">
+                    <li><a href="index.html" style="color: var(--text-muted);">Home</a></li>
+                    <li style="color: var(--text-muted);" aria-hidden="true">/</li>
+                    <li><a href="about.html" aria-current="page" style="color: var(--text-primary); font-weight: 500;">About</a></li>
+                </ol>
+            </nav>
+
+            <h1 style="margin-bottom: 1.5rem;">About Me</h1>
+            
+            <div class="about-grid">
+                <!-- Profile / Bio -->
+                <article class="bio">
+                    <h2 id="bio-heading">My Mission</h2>
+                    <p>
+                        I am a software developer and accessibility engineer who believes that access to information and technology is a fundamental human right. Over the past decade, I have focused on closing the usability gap between standard interfaces and assistive tech like screen readers, switch access keys, and screen magnifiers.
+                    </p>
+                    <p>
+                        My philosophy is simple: **Build it semantic, build it solid, and style it flexible**. By relying on native HTML5 structures rather than over-complicated custom div structures, we build sites that are naturally responsive, performant, and universally navigable.
+                    </p>
+                    <p>
+                        When I'm not writing code, I conduct standard accessibility audits, contribute to open-source guidelines, and advise design teams on creating focus-friendly layouts from Day One.
+                    </p>
+                </article>
+
+                <!-- Skills Showcase with Accessible Tab Panel -->
+                <section class="skills-section" aria-labelledby="skills-heading">
+                    <h2 id="skills-heading" class="sr-only-alert">Skills Categories</h2>
+                    
+                    <!-- Tab List -->
+                    <div role="tablist" class="filter-container" aria-label="Professional skill categories">
+                        <button role="tab" aria-selected="true" aria-controls="tech-skills" id="tab-tech" class="filter-btn">
+                            Core Technologies
+                        </button>
+                        <button role="tab" aria-selected="false" aria-controls="a11y-skills" id="tab-a11y" class="filter-btn" tabindex="-1">
+                            A11y Auditor Tools
+                        </button>
+                        <button role="tab" aria-selected="false" aria-controls="soft-skills" id="tab-soft" class="filter-btn" tabindex="-1">
+                            Process & Soft Skills
+                        </button>
+                    </div>
+
+                    <!-- Tab Panels -->
+                    <div role="tabpanel" id="tech-skills" aria-labelledby="tab-tech">
+                        <ul class="skills-grid">
+                            <li class="skill-item">HTML5 Semantic</li>
+                            <li class="skill-item">CSS Grid / Flex</li>
+                            <li class="skill-item">Vanilla JS</li>
+                            <li class="skill-item">Node.js</li>
+                            <li class="skill-item">TypeScript</li>
+                            <li class="skill-item">RESTful APIs</li>
+                        </ul>
+                    </div>
+
+                    <div role="tabpanel" id="a11y-skills" aria-labelledby="tab-a11y" hidden>
+                        <ul class="skills-grid">
+                            <li class="skill-item">NVDA / JAWS</li>
+                            <li class="skill-item">VoiceOver</li>
+                            <li class="skill-item">WAVE Toolbar</li>
+                            <li class="skill-item">Axe-Core</li>
+                            <li class="skill-item">Screen Magnifiers</li>
+                            <li class="skill-item">Color Contrast</li>
+                        </ul>
+                    </div>
+
+                    <div role="tabpanel" id="soft-skills" aria-labelledby="tab-soft" hidden>
+                        <ul class="skills-grid">
+                            <li class="skill-item">A11y Training</li>
+                            <li class="skill-item">UX Research</li>
+                            <li class="skill-item">Agile / Scrum</li>
+                            <li class="skill-item">Technical Writing</li>
+                            <li class="skill-item">Public Speaking</li>
+                            <li class="skill-item">Mentorship</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Professional Timeline -->
+            <section class="section" aria-labelledby="experience-heading" style="margin-top: 4rem;">
+                <h2 id="experience-heading">Work Experience & Education</h2>
+                <p>My career path focusing on frontend optimization, structured markup, and keyboard inclusive controls.</p>
+                
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-meta">2023 - Present</div>
+                        <h3>Lead Accessibility Architect — InclusiveTech Systems</h3>
+                        <p>Direct accessibility compliance procedures across enterprise SaaS applications. Re-engineered core layout systems to meet WCAG 2.2 AAA guidelines and mentored developer teams on assistive tech integrations.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-meta">2020 - 2023</div>
+                        <h3>Senior Web Developer — OpenAccess Web Studio</h3>
+                        <p>Programmed responsive portfolios, e-commerce storefronts, and government platforms. Spearheaded the creation of an open-source lightweight theme framework focused on `:focus-visible` UI enhancements.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-meta">2017 - 2020</div>
+                        <h3>Frontend Specialist — Pixel & Semantics Inc.</h3>
+                        <p>Constructed accessible user interfaces. Oversaw Lighthouse validation audits, achieving a consistent 100/100 score across client products.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-meta">2013 - 2017</div>
+                        <h3>B.S. in Computer Science — Metro University</h3>
+                        <p>Specialized in Human-Computer Interaction (HCI). Researched hardware-switch-key accessibility controls for motor-impaired computer users.</p>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                &copy; <span id="current-year">2026</span> Alex Mercer. Designed with semantic accessibility.
+            </div>
+            
+            <address class="footer-address">
+                <ul class="social-links">
+                    <li>
+                        <a href="https://github.com/alexmercer" class="social-link" aria-label="Visit Alex Mercer's GitHub profile" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/alexmercer" class="social-link" aria-label="Connect with Alex Mercer on LinkedIn" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </address>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

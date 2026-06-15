@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Alex Mercer's accessible web engineering projects. Filter through full-stack web applications, open-source accessibility tools, and compliance audits.">
+    <meta name="keywords" content="Portfolio Showcase, Web Accessibility Projects, Semantic Layouts, HTML5 projects, Keyboard Navigable Projects">
+    <meta name="author" content="Alex Mercer">
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://alexmercer.dev/projects.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alexmercer.dev/projects.html">
+    <meta property="og:title" content="Projects | Alex Mercer - Accessibility Engineering">
+    <meta property="og:description" content="Explore a selection of semantic web projects engineered for WCAG compliance, high visual aesthetics, and flawless keyboard usability.">
+    <meta property="og:image" content="https://alexmercer.dev/images/avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alexmercer.dev/projects.html">
+    <meta property="twitter:title" content="Projects | Alex Mercer - Accessibility Engineering">
+    <meta property="twitter:description" content="Explore a selection of semantic web projects engineered for WCAG compliance, high visual aesthetics, and flawless keyboard usability.">
+    <meta property="twitter:image" content="https://alexmercer.dev/images/avatar.png">
+
+    <title>Projects | Alex Mercer - Web Accessibility Portfolio</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="Alex Mercer Portfolio Home">
+                Alex<span class="logo-dot">.</span>Mercer
+            </a>
+            
+            <nav class="nav" aria-label="Primary Navigation">
+                <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <ul id="nav-menu" class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-pressed="false" aria-label="Switch to light theme">
+                    <svg class="theme-icon-dark" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 2a1 1 0 01.7.3l.7.7a1 1 0 01-1.4 1.4L14 5.7a1 1 0 01-.7-.7.9.9 0 011-1zm-8 .3a1 1 0 010 1.4l-.7.7a1 1 0 01-1.4-1.4l.7-.7a1 1 0 011.4 0zM10 6a4 4 0 100 8 4 4 0 000-8zM3 9a1 1 0 110 2H2a1 1 0 110-2h1zm15 0a1 1 0 110 2h-1a1 1 0 110-2h1zM5 14.3a1 1 0 011.4 0l.7.7a1 1 0 01-1.4 1.4l-.7-.7a1 1 0 010-1.4zm10.7 0a1 1 0 010 1.4l-.7.7a1 1 0 01-1.4-1.4l.7-.7a1 1 0 011.4 0zM10 16a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1z"></path>
+                    </svg>
+                    <svg class="theme-icon-light" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <div class="container section">
+
+            <!-- Breadcrumbs -->
+            <nav aria-label="Breadcrumb" style="margin-bottom: 2rem;">
+                <ol style="display: flex; list-style: none; gap: 0.5rem; font-size: 0.9rem; padding: 0;">
+                    <li><a href="index.html" style="color: var(--text-muted);">Home</a></li>
+                    <li style="color: var(--text-muted);" aria-hidden="true">/</li>
+                    <li><a href="projects.html" aria-current="page" style="color: var(--text-primary); font-weight: 500;">Projects</a></li>
+                </ol>
+            </nav>
+
+            <h1>My Work</h1>
+            <p>Explore my portfolio of web design and full-stack solutions built around WCAG 2.2 criteria. Use the filter controls below to view items by category.</p>
+
+            <!-- Screen-Reader Live Region for dynamic project count updates -->
+            <div id="filter-announcer" class="sr-only-alert" aria-live="polite" role="status">
+                Showing all 6 projects.
+            </div>
+
+            <!-- Accessible Filters (Standard Buttons with pressed states) -->
+            <div class="filter-container" style="margin-top: 2rem;" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn" aria-pressed="true" data-filter="all">All Projects</button>
+                <button type="button" class="filter-btn" aria-pressed="false" data-filter="apps">Web Applications</button>
+                <button type="button" class="filter-btn" aria-pressed="false" data-filter="tools">A11y Tools</button>
+                <button type="button" class="filter-btn" aria-pressed="false" data-filter="audits">Compliance Audits</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projects-grid-list">
+
+                <!-- Project 1 -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(263, 70%, 25%), hsl(180, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">HTML5/JS</li>
+                            <li class="project-tag">A11y Audit</li>
+                        </ul>
+                        <h3>A11y Auditor Tool</h3>
+                        <p>An open-source browser utility checking sites dynamically for contrast irregularities and missing keyboard handlers.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/a11y-auditor" class="project-link" aria-label="View A11y Auditor Tool source code on GitHub" target="_blank" rel="noopener">Codebase</a>
+                            <a href="https://a11y-auditor.dev" class="project-link" aria-label="Visit live website for A11y Auditor Tool" target="_blank" rel="noopener">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="apps">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(320, 70%, 25%), hsl(220, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">CSS Grid</li>
+                            <li class="project-tag">WCAG AAA</li>
+                        </ul>
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>A fully semantic dashboard showcasing high-density data tables, accessible graphs, and assistive keyboard short-keys.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/accessible-shop-dashboard" class="project-link" aria-label="View E-Commerce Dashboard source code on GitHub" target="_blank" rel="noopener">Codebase</a>
+                            <a href="https://dashboard-a11y.dev" class="project-link" aria-label="Visit live website for E-Commerce Dashboard" target="_blank" rel="noopener">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="apps">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(140, 70%, 25%), hsl(260, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">Screen Readers</li>
+                            <li class="project-tag">Vanilla JS</li>
+                        </ul>
+                        <h3>Soundscape Audio Player</h3>
+                        <p>A media player engineered with meticulous screen reader aria-live integrations, customizable keyboard controls, and tactile UX.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/soundscape" class="project-link" aria-label="View Soundscape Audio Player source code on GitHub" target="_blank" rel="noopener">Codebase</a>
+                            <a href="https://soundscape-player.dev" class="project-link" aria-label="Visit live website for Soundscape Audio Player" target="_blank" rel="noopener">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(10, 70%, 25%), hsl(50, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">Polyfill</li>
+                            <li class="project-tag">Focus-Visible</li>
+                        </ul>
+                        <h3>Focus-Trap Assistant</h3>
+                        <p>A lightweight, dependency-free JS utility to easily establish focal capture contexts for accessible modals, dialogs, and panels.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/focus-trap-assistant" class="project-link" aria-label="View Focus-Trap Assistant source code on GitHub" target="_blank" rel="noopener">Codebase</a>
+                            <a href="https://focus-trap.dev" class="project-link" aria-label="Visit live website for Focus-Trap Assistant" target="_blank" rel="noopener">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-category="audits">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(200, 70%, 25%), hsl(280, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">WCAG 2.2</li>
+                            <li class="project-tag">Consulting</li>
+                        </ul>
+                        <h3>EduPortal Compliance Audit</h3>
+                        <p>A comprehensive review and remediation of a university portal system, scaling accessibility ratings from failing to AA standard compliance.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/eduportal-audit-docs" class="project-link" aria-label="View EduPortal Compliance Audit documentation on GitHub" target="_blank" rel="noopener">Audit Docs</a>
+                            <a href="https://eduportal.university.edu" class="project-link" aria-label="Visit audited university portal website" target="_blank" rel="noopener">Live Site</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card" data-category="tools">
+                    <div class="project-img-wrapper">
+                        <div style="background: linear-gradient(135deg, hsl(340, 70%, 25%), hsl(40, 70%, 25%)); width: 100%; height: 100%;" aria-hidden="true"></div>
+                    </div>
+                    <div class="project-content">
+                        <ul class="project-tags">
+                            <li class="project-tag">Validator</li>
+                            <li class="project-tag">Form A11y</li>
+                        </ul>
+                        <h3>Auto-Aria Form Helper</h3>
+                        <p>A client-side validation script that hooks into native HTML form checks and builds fully associated, accessible description tags on-the-fly.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/alexmercer/auto-aria-forms" class="project-link" aria-label="View Auto-Aria Form Helper source code on GitHub" target="_blank" rel="noopener">Codebase</a>
+                            <a href="https://forms-a11y.dev" class="project-link" aria-label="Visit live website for Auto-Aria Form Helper" target="_blank" rel="noopener">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-copyright">
+                &copy; <span id="current-year">2026</span> Alex Mercer. Designed with semantic accessibility.
+            </div>
+            
+            <address class="footer-address">
+                <ul class="social-links">
+                    <li>
+                        <a href="https://github.com/alexmercer" class="social-link" aria-label="Visit Alex Mercer's GitHub profile" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/alexmercer" class="social-link" aria-label="Connect with Alex Mercer on LinkedIn" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </address>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
